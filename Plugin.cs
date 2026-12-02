@@ -22,7 +22,7 @@ namespace PhotographedEvents {
         
         internal const string ABILITY_GUID = "PhotographedEvents";
 
-        public const string PLUGIN_NAME = "Photographed Events C# Backend";
+        public const string PLUGIN_NAME = "Photographed Events Sigils";
         
         public const string PLUGIN_VERSION = "1.0.0";
     }
